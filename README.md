@@ -5,6 +5,7 @@ A Discord bot for climate charts and live weather: 15 years of hourly weather da
 Climate data is sourced from [Open-Meteo](https://open-meteo.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Radar imagery © [RainViewer](https://www.rainviewer.com); basemap © OpenStreetMap contributors © [CARTO](https://carto.com).
 
 ![Buenos Aires vs Reykjavík temperature climatology](docs/examples/heatmap-buenos-aires-vs-reykjavik.png)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsaramaebee%2Fatmosfera.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsaramaebee%2Fatmosfera?ref=badge_shield)
 
 Top panel: Buenos Aires' diurnal cycle through the year — hot orange summer afternoons in January, cool cyan winter dawns in July. Bottom: Reykjavík maxes out at the green "cool" band, and the dark stripe at the top contracts almost to nothing in mid-June (polar-day effect). Twilight overlay marks hours when the sun is below the horizon.
 
@@ -168,3 +169,6 @@ Code is [Apache 2.0](LICENSE).
 Climate data — historical hourly archive and geocoding — comes from [Open-Meteo](https://open-meteo.com) under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The data is reused with modification: hourly observations are aggregated into 15-year climatologies, smoothed, and converted into chart imagery. Every chart message in Discord credits Open-Meteo in its footer.
 
 Radar imagery comes from [RainViewer](https://www.rainviewer.com)'s free public API. Basemap tiles are [CARTO](https://carto.com) Positron (light theme) / Dark Matter (dark theme), © OpenStreetMap contributors © CARTO, free for non-commercial use **conditional on attribution** — which is why every radar frame carries the credit line in its bottom bar, and every radar message repeats it. Do not remove either while these providers are in use (see [ADR 0001](docs/adr/0001-radar-imagery-stack.md)).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsaramaebee%2Fatmosfera.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsaramaebee%2Fatmosfera?ref=badge_large)
